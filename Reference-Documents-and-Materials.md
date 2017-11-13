@@ -1,4 +1,4 @@
-WoWee Elvis User [Manual](http://www.theoldrobots.com/images7b/Elvis_Manual.pdf) <br>
+[WoWee Alive Elvis User Manual](http://www.theoldrobots.com/images7b/Elvis_Manual.pdf) <br>
 [How To Control Elvis from External PC Part 1](http://www.robocommunity.com/article/14221/how-to-control-the-wowwee-alive-elvis-from-an-external-pc) <br>
 [How To Control Elvis from External PC Part 2](http://www.robocommunity.com/article/14488/how-to-control-the-wowwee-alive-elvis-from-an-external-pc-part-2) <br>
 [How To Control Elvis from External PC Part 3](http://www.robocommunity.com/article/14572/how-to-control-the-wowwee-alive-elvis-from-an-external-pc-part-3) <br>
