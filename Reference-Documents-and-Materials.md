@@ -1,5 +1,7 @@
 [Raspberry Pi Speech Recognition](https://wolfpaulus.com/embedded/raspberrypi2-sr/)<br>
 
+[Atmega Timers and Timer Interrupts](https://oscarliang.com/arduino-timer-and-interrupt-tutorial/)<br>
+
 [WoWee Alive Elvis User Manual](http://www.theoldrobots.com/images7b/Elvis_Manual.pdf) <br>
 [How To Control Elvis from External PC Part 1](http://www.robocommunity.com/article/14221/how-to-control-the-wowwee-alive-elvis-from-an-external-pc) <br>
 [How To Control Elvis from External PC Part 2](http://www.robocommunity.com/article/14488/how-to-control-the-wowwee-alive-elvis-from-an-external-pc-part-2) <br>
