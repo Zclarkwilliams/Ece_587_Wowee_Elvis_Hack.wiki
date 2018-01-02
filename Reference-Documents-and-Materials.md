@@ -1,5 +1,7 @@
 [Raspberry Pi Speech Recognition](https://wolfpaulus.com/embedded/raspberrypi2-sr/)<br>
 
+[ROS with OpenCV Arduino and Pi](https://drive.google.com/file/d/0B0ax5Zkiy_RDX2haamUxWTlNSWc/view)<br>
+
 [Atmega Timers and Timer Interrupts](https://oscarliang.com/arduino-timer-and-interrupt-tutorial/)<br>
 
 [WoWee Alive Elvis User Manual](http://www.theoldrobots.com/images7b/Elvis_Manual.pdf) <br>
