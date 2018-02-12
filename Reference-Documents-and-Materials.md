@@ -15,3 +15,6 @@
 [Controlling Elvis P1 - Inside the Cartridge](http://www.robocommunity.com/article/13837/controlling-the-wowwee-alive-elvis-part-1-inside-the-cartridge) <br>
 [Controlling Elvis P2 - Custom Cartridge](http://www.robocommunity.com/article/13840/controlling-wowwees-alive-elvis-part-2-custom-cartridge) <br>
 [Controlling Elvis P2 - Animation Scripts](http://www.robocommunity.com/article/13843/controlling-wowwees-alive-elvis-part-3-animation-scripts) <br>
+
+[move_base](http://library.isr.ist.utl.pt/docs/roswiki/move_base.html)<br>
+[Avoidance](https://github.com/markwsilliman/turtlebot)<br>
